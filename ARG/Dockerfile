@@ -1,0 +1,5 @@
+ARG VERSION
+ARG COURSE
+FROM almalinux:${VERSION}
+RUN echo "ARG passed version is: ${VERSION}"
+ENV COURSE=${COURSE}
